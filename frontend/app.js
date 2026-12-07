@@ -2,7 +2,7 @@
 // The displayed road route uses the actual ordered coordinates returned by graph.pl.
 
 const DEFAULT_CENTER = [11.5936, 37.3908];
-const ROUTE_API_URL = `${window.location.protocol === 'file:' ? 'http:' : window.location.protocol}//${window.location.hostname || 'localhost'}:5000/route`;
+const ROUTE_API_URL = 'https://waypoint-ai-path-finder-2.onrender.com/route';
 const MAX_GEOLOCATION_AGE_MS = 5000;
 
 const map = L.map('map').setView(DEFAULT_CENTER, 13);
